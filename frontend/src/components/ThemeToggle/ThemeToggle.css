@@ -1,0 +1,60 @@
+.theme-toggle{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.theme-toggle span{
+    color:#38bdf8;
+    font-size:22px;
+}
+
+.theme-toggle button{
+    width:60px;
+    height:30px;
+    border:none;
+    border-radius:50px;
+    cursor:pointer;
+    background:#334155;
+    position:relative;
+    transition:.3s;
+}
+
+.theme-toggle button.active{
+    background:#2563eb;
+}
+
+.toggle-circle{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    background:white;
+    position:absolute;
+    top:3px;
+    left:3px;
+    transition:.3s;
+}
+
+button.active .toggle-circle{
+    left:33px;
+}
+
+/* Light Theme */
+
+body.light-theme{
+    background:#f8fafc;
+    color:#0f172a;
+    transition:.3s;
+}
+
+body.light-theme .sidebar{
+    background:#ffffff;
+}
+
+body.light-theme .navbar{
+    background:#ffffff;
+}
+
+body.light-theme .dashboard{
+    background:#f1f5f9;
+}

@@ -1,0 +1,125 @@
+.earth-card{
+    background:#111827;
+    border-radius:20px;
+    padding:20px;
+    height:420px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid #1f2937;
+}
+
+.earth-card h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.earth-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:320px;
+}
+
+.earth-image{
+    width:270px;
+    height:270px;
+    border-radius:50%;
+    object-fit:cover;
+
+    animation:rotateEarth 30s linear infinite,
+              floating 5s ease-in-out infinite;
+
+    box-shadow:
+        0 0 40px #2563eb,
+        0 0 90px #38bdf8;
+}
+
+@keyframes rotateEarth{
+
+from{
+transform:rotate(0deg);
+}
+
+to{
+transform:rotate(360deg);
+}
+
+}
+
+@keyframes floating{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}.earth-card{
+    background:#111827;
+    border-radius:20px;
+    padding:20px;
+    height:420px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid #1f2937;
+}
+
+.earth-card h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.earth-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:320px;
+}
+
+.earth-image{
+    width:270px;
+    height:270px;
+    border-radius:50%;
+    object-fit:cover;
+
+    animation:rotateEarth 30s linear infinite,
+              floating 5s ease-in-out infinite;
+
+    box-shadow:
+        0 0 40px #2563eb,
+        0 0 90px #38bdf8;
+}
+
+@keyframes rotateEarth{
+
+from{
+transform:rotate(0deg);
+}
+
+to{
+transform:rotate(360deg);
+}
+
+}
+
+@keyframes floating{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}

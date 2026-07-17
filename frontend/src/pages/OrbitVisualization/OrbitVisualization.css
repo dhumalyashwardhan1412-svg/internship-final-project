@@ -1,0 +1,67 @@
+.orbit-page{
+    display:flex;
+    min-height:100vh;
+    background:#020617;
+    color:white;
+}
+
+.orbit-wrapper{
+    flex:1;
+    padding:20px;
+}
+
+.orbit-header{
+    margin:20px 0;
+}
+
+.orbit-header h1{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.orbit-header p{
+    color:#94a3b8;
+}
+
+.orbit-3d{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.orbit-view{
+    margin-bottom:20px;
+}
+
+.orbit-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.orbit-alerts{
+    margin-bottom:20px;
+}
+
+@media(max-width:992px){
+
+.orbit-3d,
+.orbit-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.orbit-wrapper{
+
+padding:15px;
+
+}
+
+}

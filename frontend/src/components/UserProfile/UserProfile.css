@@ -1,0 +1,114 @@
+.user-profile{
+    background:#0b1728;
+    color:white;
+    padding:25px;
+    border-radius:18px;
+    text-align:center;
+}
+
+.profile-top{
+    border-bottom:1px solid #1f2937;
+    padding-bottom:25px;
+}
+
+.avatar{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:#1e293b;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:48px;
+    color:#38bdf8;
+    box-shadow:0 0 25px rgba(56,189,248,.3);
+}
+
+.profile-top h2{
+    margin-top:20px;
+}
+
+.profile-top p{
+    color:#94a3b8;
+    margin-top:8px;
+}
+
+.online-status{
+    margin-top:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    color:#22c55e;
+    font-size:14px;
+}
+
+.profile-info{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.info-card{
+    background:#111827;
+    padding:15px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.info-card svg{
+    font-size:22px;
+    color:#38bdf8;
+}
+
+.info-card h4{
+    margin:0;
+}
+
+.info-card p{
+    margin-top:4px;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.profile-actions{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.profile-actions button{
+    border:none;
+    padding:14px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    transition:.3s;
+}
+
+.settings-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.settings-btn:hover{
+    background:#1d4ed8;
+}
+
+.logout-btn{
+    background:#dc2626;
+    color:white;
+}
+
+.logout-btn:hover{
+    background:#b91c1c;
+}

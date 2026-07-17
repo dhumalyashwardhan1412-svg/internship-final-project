@@ -1,0 +1,81 @@
+.mission-page{
+    display:flex;
+    min-height:100vh;
+    background:#020617;
+    color:white;
+}
+
+.mission-wrapper{
+    flex:1;
+    padding:20px;
+}
+
+.mission-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+}
+
+.mission-header h1{
+    color:#38bdf8;
+}
+
+.mission-3d{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.orbit-section{
+    margin-bottom:20px;
+}
+
+.telemetry-section{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.timeline-section{
+    margin-bottom:20px;
+}
+
+.analytics-section{
+    margin-bottom:20px;
+}
+
+.chat-section{
+    margin-bottom:20px;
+}
+
+@media(max-width:1200px){
+
+.mission-3d,
+.telemetry-section{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.mission-wrapper{
+
+padding:15px;
+
+}
+
+.mission-header{
+
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+
+}
+
+}

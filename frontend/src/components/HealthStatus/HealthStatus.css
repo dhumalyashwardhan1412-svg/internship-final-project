@@ -1,0 +1,78 @@
+.health-status{
+    color:white;
+}
+
+.health-status h2{
+    margin-bottom:20px;
+}
+
+.health-circle{
+    display:flex;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.circle{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:10px solid #22c55e;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 0 25px rgba(34,197,94,.4);
+}
+
+.circle h1{
+    font-size:42px;
+}
+
+.circle span{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.system-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.system-card{
+    background:#111827;
+    padding:15px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    transition:.3s;
+}
+
+.system-card:hover{
+    transform:translateX(5px);
+    background:#1e293b;
+}
+
+.icon{
+    font-size:24px;
+    color:#38bdf8;
+}
+
+.details{
+    flex:1;
+}
+
+.details h4{
+    margin:0;
+}
+
+.details p{
+    margin-top:4px;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+.system-card strong{
+    color:#22c55e;
+}

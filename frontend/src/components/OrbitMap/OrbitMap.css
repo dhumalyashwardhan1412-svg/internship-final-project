@@ -1,0 +1,156 @@
+.orbit-map-card{
+    background:#0f172a;
+    border-radius:18px;
+    padding:20px;
+    color:#fff;
+    box-shadow:0 0 25px rgba(0,255,255,.15);
+}
+
+.orbit-map-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.orbit-map-header h2{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#42c8ff;
+    font-size:24px;
+}
+
+.live-dot{
+    color:#00ff99;
+    font-weight:bold;
+}
+
+/* Map */
+
+.map-container{
+    position:relative;
+    width:100%;
+    height:340px;
+    overflow:hidden;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.world-map{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* Orbit */
+
+.orbit-line{
+    position:absolute;
+    top:50%;
+    left:-25%;
+    width:150%;
+    height:3px;
+    background:linear-gradient(90deg,
+    transparent,
+    cyan,
+    white,
+    cyan,
+    transparent);
+    opacity:.8;
+}
+
+/* Satellite */
+
+.satellite{
+    position:absolute;
+    top:47%;
+    left:5%;
+    color:#00e5ff;
+    font-size:28px;
+    text-shadow:0 0 12px cyan;
+    animation:fly 10s linear infinite;
+}
+
+/* Current Location */
+
+.location-pin{
+    position:absolute;
+    top:42%;
+    left:73%;
+    color:#ff4444;
+    font-size:18px;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes fly{
+
+0%{
+left:5%;
+}
+
+100%{
+left:92%;
+}
+
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.3);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* Info */
+
+.orbit-info{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.info-box{
+    background:#111c33;
+    border-radius:12px;
+    padding:15px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.info-box span{
+    color:#9ca3af;
+    font-size:13px;
+}
+
+.info-box h4{
+    margin-top:8px;
+    color:#42c8ff;
+}
+
+.status{
+    color:#00ff99 !important;
+}
+
+@media(max-width:768px){
+
+.orbit-info{
+grid-template-columns:1fr;
+}
+
+.map-container{
+height:240px;
+}
+
+}

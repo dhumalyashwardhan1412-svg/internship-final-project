@@ -1,0 +1,76 @@
+.telemetry-table{
+    color:white;
+}
+
+.table-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.table-header button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.table-header button:hover{
+    background:#1d4ed8;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#111827;
+}
+
+th{
+    padding:14px;
+    text-align:left;
+    color:#cbd5e1;
+    font-size:14px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #1f2937;
+    color:#e2e8f0;
+}
+
+tbody tr{
+    transition:.3s;
+}
+
+tbody tr:hover{
+    background:#111827;
+}
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.healthy{
+    background:#14532d;
+    color:#4ade80;
+}
+
+.warning{
+    background:#78350f;
+    color:#facc15;
+}
+
+.critical{
+    background:#7f1d1d;
+    color:#f87171;
+}

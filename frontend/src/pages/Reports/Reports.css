@@ -1,0 +1,74 @@
+.reports-page{
+    display:flex;
+    min-height:100vh;
+    background:#020617;
+    color:white;
+}
+
+.reports-wrapper{
+    flex:1;
+    padding:20px;
+}
+
+.reports-header{
+    margin:20px 0;
+}
+
+.reports-header h1{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.reports-header p{
+    color:#94a3b8;
+}
+
+.report-generator-section,
+.report-charts,
+.report-history,
+.report-notification{
+    margin-bottom:20px;
+}
+
+.report-history{
+    background:#0b1728;
+    padding:20px;
+    border-radius:15px;
+}
+
+.report-history h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+.report-history table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.report-history th,
+.report-history td{
+    padding:15px;
+    border-bottom:1px solid #1e293b;
+    text-align:left;
+}
+
+.report-history th{
+    color:#38bdf8;
+}
+
+.report-history tr:hover{
+    background:#111827;
+}
+
+@media(max-width:768px){
+
+.reports-wrapper{
+    padding:15px;
+}
+
+.report-history{
+    overflow-x:auto;
+}
+
+}

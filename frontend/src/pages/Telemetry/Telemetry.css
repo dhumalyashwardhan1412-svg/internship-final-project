@@ -1,0 +1,62 @@
+.telemetry-page{
+    display:flex;
+    min-height:100vh;
+    background:#020617;
+    color:white;
+}
+
+.telemetry-wrapper{
+    flex:1;
+    padding:20px;
+}
+
+.telemetry-header{
+    margin:20px 0;
+}
+
+.telemetry-header h1{
+    color:#38bdf8;
+}
+
+.telemetry-top{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.telemetry-table{
+    margin-bottom:20px;
+}
+
+.telemetry-charts{
+    margin-bottom:20px;
+}
+
+.telemetry-bottom{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+@media(max-width:992px){
+
+.telemetry-top,
+.telemetry-bottom{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.telemetry-wrapper{
+
+padding:15px;
+
+}
+
+}

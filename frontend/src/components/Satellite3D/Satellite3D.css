@@ -1,0 +1,65 @@
+.sat-card{
+
+background:#111827;
+border-radius:20px;
+padding:20px;
+height:420px;
+overflow:hidden;
+border:1px solid #1f2937;
+
+}
+
+.sat-card h2{
+
+color:#38bdf8;
+
+}
+
+.sat-box{
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:320px;
+
+}
+
+.sat-image{
+
+width:230px;
+
+animation:
+floatSatellite 4s ease-in-out infinite,
+rotateSatellite 12s linear infinite;
+
+filter:drop-shadow(0 0 20px cyan);
+
+}
+
+@keyframes floatSatellite{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@keyframes rotateSatellite{
+
+from{
+rotate:0deg;
+}
+
+to{
+rotate:360deg;
+}
+
+}
